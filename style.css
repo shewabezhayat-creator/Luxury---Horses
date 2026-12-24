@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
     background-color: lightblue;
 }
@@ -42,3 +43,33 @@ img {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
     margin: 20px auto;
 }
+=======
+body {
+    background-color: lightblue;
+}
+:root {
+    --primary-color: green;
+    --secondary-color: orange;
+    --background-color: white;
+    --text-color: black;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+body {
+    margin: 0;
+    background-color: #17243f;
+}
+
+.video-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+>>>>>>> 31414af60e88e2a787b1c74cd0ddd25fb0b672a4
