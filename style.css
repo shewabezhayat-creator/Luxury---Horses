@@ -1,75 +1,199 @@
-<<<<<<< HEAD
-body {
-    background-color: lightblue;
-}
 :root {
-    --primary-color: green;
-    --secondary-color: orange;
-    --background-color: white;
-    --text-color: black;
+  --bg-page: #fbf2e5;
+  --bg-surface: #99441d;
+  --ink-dark: #16192c;
+  --ink-soft: #434966;
+  --indigo: #1d2d6b;
+  --terracotta: #c84b31;
+  --saffron: #e09f1f;
+  --emerald: #1b6b5a;
+  --rose-tint: #fde8e2;
+  --mint-tint: #e3f4ef;
+  --border-bold: #16192c;
+  --focus-ring: #0ea5e9;
 }
 
 body {
-    background-color: var(--background-color);
-    color: var(--text-color);
+  margin: 0;
+  color: var(--ink-dark);
+  background:
+    radial-gradient(circle at 12% 8%, rgba(224, 159, 31, 0.18), transparent 28%),
+    radial-gradient(circle at 90% 18%, rgba(200, 75, 49, 0.14), transparent 32%),
+    var(--bg-page);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  
 }
 
-body {
-    margin: 0;
-    background-color: #17243f;
+
+h2 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  color: var(--indigo);
+  padding-left: 0.9rem;
+  border-left: 0.35rem solid var(--terracotta);
 }
 
-.video-background {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -1;
+h3 {
+  font-size: 1.35rem;
+  color: var(--emerald);
 }
-/* Responsive Images */
+
+p,
+ol {
+  margin-top: ;
+  margin-bottom: 1.15rem;
+}
+
+ol {
+  padding-left: 1.5rem;
+}
+
+ol li::marker {
+  color: var(--terracotta);
+  font-weight: 700;
+}
+
+a {
+  color: var(--terracotta);
+  font-weight: 600;
+  transition: transform 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+a:hover,
+a:focus {
+  color: var(--indigo);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+main,
+.container {
+  width: 100%;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 3.5rem;
+}
+header,
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(90deg, var(--indigo), var(--emerald));
+  border-bottom: 4px solid var(--saffron);
+  box-shadow: 0 6px 20px rgba(22, 25, 44, 0.22);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  margin: 0px 0;
+  padding: 0.8rem 1rem;
+  
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.95rem 0.95rem;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: 1.125rem;
+   gap: px;
+}
+nav a:focus-visible {
+  outline: 1px solid var(--focus-ring);
+  outline-offset: 2px;
+}
 img {
-    max-width: 100%;
-    height: auto;
-    display: block;
+  display: block;
+  max-width: 100%;
+  height: auto;
+   display: inline-block;
+}
+video{
+    width: 230px;
+    height: 360px;
 }
 
-/* Rounded Image with Shadow */
-.horse-image {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    margin: 20px auto;
-}
-=======
-body {
-    background-color: lightblue;
-}
-:root {
-    --primary-color: green;
-    --secondary-color: orange;
-    --background-color: white;
-    --text-color: black;
-}
-
-body {
-    background-color: var(--background-color);
-    color: var(--text-color);
-}
-
-body {
-    margin: 0;
-    background-color: #17243f;
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
 }
 
 .video-background {
-    position: fixed;
-    inset: 0;
+    position: absolute;
     width: 100%;
-    height: 100%;
+    height: 85%;
     object-fit: cover;
-    z-index: -1;
+    z-index: 0;
 }
->>>>>>> 31414af60e88e2a787b1c74cd0ddd25fb0b672a4
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    justify-content: centers;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+    
+}
+
+
+.nav-links a:hover {
+    color: #f5a623;
+}
+.hero-content {
+    position: absolute;
+    top: 10%;
+    left: 2%;
+}
+.hero-content h1 {
+    font-size: 85px;
+    font-weight: 0;
+    color: #f5a623;
+    line-height: 1.1;
+    letter-spacing: 2px;
+}
+table {
+    width: 80%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid #485593;
+    padding: 12px;
+}
+
+th {
+    background: rgb(68, 76, 142);
+    color: white;
+}
+
+td {
+    background: #fdf5e6;
+    
+    th td1 {    color: #4e4ba1;
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    padding: 15px;
+    color: #291e02;
+}
+
